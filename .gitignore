@@ -1,0 +1,5 @@
+# Packet captures are not committed (see captures/README.md)
+*.pcap
+*.pcapng
+__pycache__/
+.DS_Store

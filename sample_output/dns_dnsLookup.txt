@@ -1,0 +1,29 @@
+=== DNS report for dnsLookup.pcap ===
+
+DNS lookups: 3  (resolver: 208.67.222.222)
+
+[ 5.505 s] A     www.cs.umass.edu   (31.3 ms)
+      A     www.cs.umass.edu -> 128.119.240.84   (TTL 21600 s)
+      TCP connection to this IP in capture? NO - looked up but never used
+
+[ 9.624 s] A     cc-api-data.adobe.io   (16.5 ms)
+      A     cc-api-data.adobe.io -> 52.5.6.70   (TTL 24 s)
+      A     cc-api-data.adobe.io -> 52.7.200.116   (TTL 24 s)
+      A     cc-api-data.adobe.io -> 3.224.25.15   (TTL 24 s)
+      A     cc-api-data.adobe.io -> 52.203.142.148   (TTL 24 s)
+      A     cc-api-data.adobe.io -> 67.202.55.132   (TTL 24 s)
+      A     cc-api-data.adobe.io -> 54.91.122.11   (TTL 24 s)
+      A     cc-api-data.adobe.io -> 54.145.54.196   (TTL 24 s)
+      A     cc-api-data.adobe.io -> 107.20.251.152   (TTL 24 s)
+      TCP connection to this IP in capture? yes
+
+[15.992 s] NS    umass.edu   (22.6 ms)
+      NS    umass.edu -> ns1.umass.edu   (TTL 3600 s)
+      NS    umass.edu -> ns3.umass.edu   (TTL 3600 s)
+      NS    umass.edu -> ns2.umass.edu   (TTL 3600 s)
+      A     ns2.umass.edu -> 128.119.10.28   (TTL 2651 s)
+      A     ns1.umass.edu -> 128.119.10.27   (TTL 3340 s)
+      A     ns3.umass.edu -> 128.103.38.68   (TTL 3308 s)
+
+Response time: min 16.5 ms, median 22.6 ms, max 31.3 ms
+Lookups answered through a CNAME (alias, often a CDN): 0

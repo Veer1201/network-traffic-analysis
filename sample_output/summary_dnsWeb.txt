@@ -1,0 +1,18 @@
+=== SUMMARY report for dnsWeb.pcap ===
+
+Packets : 560
+Duration: 5.933 s
+
+Protocol breakdown:
+  TCP/HTTP                       330 pkts  (58.9%)
+  TCP/HTTPS/TLS                  199 pkts  (35.5%)
+  UDP/DNS                         16 pkts  (2.9%)
+  UDP/SSDP                         8 pkts  (1.4%)
+  Other (non-IP, e.g. STP)         7 pkts  (1.2%)
+
+Top talkers (bytes sent):
+  128.119.245.12       292,837 bytes
+  209.197.3.15          49,432 bytes
+  172.217.12.202        37,708 bytes
+  192.168.10.37         23,265 bytes
+  52.20.111.22           4,856 bytes

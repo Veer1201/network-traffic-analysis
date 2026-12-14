@@ -1,0 +1,50 @@
+=== DNS report for dnsWeb.pcap ===
+
+DNS lookups: 8  (resolver: 208.67.222.222)
+
+[ 2.580 s] A     gaia.cs.umass.edu   (21.9 ms)
+      A     gaia.cs.umass.edu -> 128.119.245.12   (TTL 21600 s)
+      TCP connection to this IP in capture? yes
+
+[ 2.674 s] A     maxcdn.bootstrapcdn.com   (16.2 ms)
+      CNAME maxcdn.bootstrapcdn.com -> cds.j3z9t3p6.hwcdn.net   (TTL 207 s)
+      A     cds.j3z9t3p6.hwcdn.net -> 209.197.3.15   (TTL 65 s)
+      TCP connection to this IP in capture? yes
+
+[ 2.675 s] A     ajax.googleapis.com   (18.7 ms)
+      A     ajax.googleapis.com -> 172.217.12.202   (TTL 200 s)
+      TCP connection to this IP in capture? yes
+
+[ 2.904 s] A     www.pearson.com   (16.2 ms)
+      CNAME www.pearson.com -> wildcard.pearson.com.edgekey.net   (TTL 446 s)
+      CNAME wildcard.pearson.com.edgekey.net -> e290.x.akamaiedge.net   (TTL 20525 s)
+      A     e290.x.akamaiedge.net -> 23.34.92.227   (TTL 13 s)
+      TCP connection to this IP in capture? NO - looked up but never used
+
+[ 2.904 s] A     www.vitalsource.com   (23.2 ms)
+      A     www.vitalsource.com -> 104.17.67.241   (TTL 300 s)
+      A     www.vitalsource.com -> 104.17.65.241   (TTL 300 s)
+      A     www.vitalsource.com -> 104.17.68.241   (TTL 300 s)
+      A     www.vitalsource.com -> 104.17.69.241   (TTL 300 s)
+      A     www.vitalsource.com -> 104.17.66.241   (TTL 300 s)
+      TCP connection to this IP in capture? NO - looked up but never used
+
+[ 2.904 s] A     redshelf.com   (24.2 ms)
+      A     redshelf.com -> 34.196.10.62   (TTL 300 s)
+      TCP connection to this IP in capture? NO - looked up but never used
+
+[ 2.922 s] A     www.amazon.com   (17.9 ms)
+      CNAME www.amazon.com -> tp.47cf2c8c9-frontier.amazon.com   (TTL 359 s)
+      CNAME tp.47cf2c8c9-frontier.amazon.com -> d3ag4hukkh62yn.cloudfront.net   (TTL 5 s)
+      A     d3ag4hukkh62yn.cloudfront.net -> 65.8.192.9   (TTL 16 s)
+      TCP connection to this IP in capture? NO - looked up but never used
+
+[ 5.768 s] A     ss-prod-ue1-notif-63.aws.adobess.com   (15.3 ms)
+      A     ss-prod-ue1-notif-63.aws.adobess.com -> 52.205.134.231   (TTL 24 s)
+      A     ss-prod-ue1-notif-63.aws.adobess.com -> 52.20.111.22   (TTL 24 s)
+      A     ss-prod-ue1-notif-63.aws.adobess.com -> 3.213.114.154   (TTL 24 s)
+      TCP connection to this IP in capture? yes
+
+Response time: min 15.3 ms, median 18.3 ms, max 24.2 ms
+Lookups answered through a CNAME (alias, often a CDN): 3
+  [chart saved] charts/dns_response_times.png

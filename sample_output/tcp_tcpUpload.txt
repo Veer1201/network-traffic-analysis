@@ -1,0 +1,21 @@
+=== TCP report for tcpUpload.pcap ===
+
+Connection: 192.168.1.114:51470  ->  128.119.245.12:80
+Packets in this connection: 180
+
+3-way handshake:
+  SYN      at   0.0000 s   client ISN = 1846205347
+  SYN-ACK  at   0.0250 s   server ISN = 2731004596
+  -> handshake RTT ~ 25.0 ms
+  Client options: MSS=1460, window scale=6, SACK allowed=True
+
+Data transfer (client -> server):
+  Bytes sent          : 153,425
+  Data segments       : 106
+  Retransmissions     : 0
+  RTT samples         : 69 (min 20.0 ms, median 28.2 ms, max 48.9 ms)
+  Final EstimatedRTT  : 36.6 ms
+  Transfer time       : 0.187 s
+  Average throughput  : 6.56 Mbit/s
+  [chart saved] charts/tcp_sequence_graph.png
+  [chart saved] charts/tcp_rtt.png

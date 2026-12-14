@@ -1,0 +1,32 @@
+=== BGP report for bgpSession.pcap ===
+
+BGP message timeline:
+  [  0.003 s] 198.51.100.1    OPEN  AS 64512, hold time 90 s, router ID 198.51.100.1
+  [  0.004 s] 198.51.100.2    OPEN  AS 64513, hold time 90 s, router ID 198.51.100.2
+  [  0.005 s] 198.51.100.1    KEEPALIVE
+  [  0.006 s] 198.51.100.2    KEEPALIVE
+  [  0.007 s] 198.51.100.2    UPDATE  announce 203.0.113.0/24  AS_PATH [64513, 64520]  LOCAL_PREF 100
+  [  0.008 s] 198.51.100.2    UPDATE  announce 198.51.100.0/24, 192.0.2.0/24  AS_PATH [64513, 64521]  LOCAL_PREF 100
+  [  0.009 s] 198.51.100.2    KEEPALIVE
+  [  0.009 s] 198.51.100.2    UPDATE  announce 203.0.113.128/25  AS_PATH [64513, 64522]  LOCAL_PREF 150
+  [  0.009 s] 198.51.100.2    UPDATE  announce 192.0.2.128/25  AS_PATH [64513, 64523]  LOCAL_PREF 150
+  [  0.009 s] 198.51.100.2    KEEPALIVE
+  [ 30.009 s] 198.51.100.1    KEEPALIVE
+  [ 30.011 s] 198.51.100.2    KEEPALIVE
+  [ 60.011 s] 198.51.100.1    KEEPALIVE
+  [ 60.013 s] 198.51.100.2    KEEPALIVE
+  [ 90.013 s] 198.51.100.1    KEEPALIVE
+  [ 90.015 s] 198.51.100.2    KEEPALIVE
+  [ 90.016 s] 198.51.100.2    UPDATE  WITHDRAW 192.0.2.0/24
+  [ 90.017 s] 198.51.100.1    NOTIFICATION  error code 6, subcode 2  (Cease - session closed on purpose)
+
+Keepalive interval per router:
+  198.51.100.1: every ~30.0 s
+  198.51.100.2: every ~30.0 s
+
+Routes still valid at the end of the capture:
+  192.0.2.128/25     via 198.51.100.2  AS_PATH [64513, 64523]  LOCAL_PREF 150
+  198.51.100.0/24    via 198.51.100.2  AS_PATH [64513, 64521]  LOCAL_PREF 100
+  203.0.113.0/24     via 198.51.100.2  AS_PATH [64513, 64520]  LOCAL_PREF 100
+  203.0.113.128/25   via 198.51.100.2  AS_PATH [64513, 64522]  LOCAL_PREF 150
+  [chart saved] charts/bgp_timeline.png
